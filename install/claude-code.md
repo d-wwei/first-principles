@@ -3,18 +3,15 @@
 ## Quick install
 
 ```bash
-# 1. Copy cognitive protocol to Claude's config
-cp cognitive-protocol.md ~/.claude/first-principles.md
-
-# 2. Add reference in CLAUDE.md
-echo '@~/.claude/first-principles.md' >> ~/.claude/CLAUDE.md
+# 1. Inject core rules into CLAUDE.md (direct content injection — works on all versions)
+cat cognitive-protocol.md >> ~/.claude/CLAUDE.md
 ```
 
 ## What gets loaded where
 
 | File | Destination | Purpose |
 |---|---|---|
-| `cognitive-protocol.md` | `~/.claude/first-principles.md` | Always-on core rules (~30 lines) |
+| `cognitive-protocol.md` | `~/.claude/CLAUDE.md` (appended) | Always-on core rules (~30 lines) |
 | `SKILL.md` | `~/.claude/skills/first-principles/SKILL.md` | Full reference (loaded on demand) |
 | `anti-patterns.md` | `~/.claude/skills/first-principles/anti-patterns.md` | Detailed anti-pattern guide |
 | `examples.md` | `~/.claude/skills/first-principles/examples.md` | Before/after reference |
@@ -22,8 +19,8 @@ echo '@~/.claude/first-principles.md' >> ~/.claude/CLAUDE.md
 ## Full install (with skill files)
 
 ```bash
-# 1. Core rules
-cp cognitive-protocol.md ~/.claude/first-principles.md
+# 1. Core rules (inject directly into CLAUDE.md)
+cat cognitive-protocol.md >> ~/.claude/CLAUDE.md
 
 # 2. Skill files
 mkdir -p ~/.claude/skills/first-principles
@@ -31,8 +28,7 @@ cp SKILL.md ~/.claude/skills/first-principles/
 cp anti-patterns.md ~/.claude/skills/first-principles/
 cp examples.md ~/.claude/skills/first-principles/
 
-# 3. Register in CLAUDE.md
-echo '@~/.claude/first-principles.md' >> ~/.claude/CLAUDE.md
+# 3. (Core rules already injected in step 1)
 ```
 
 ## Verify
@@ -41,12 +37,11 @@ Ask Claude Code: "What are the first-principles cognitive rules you're following
 
 ## Stacking with Tacit Knowledge
 
-If `~/.claude/tacit-knowledge.md` is already referenced in `CLAUDE.md`, no changes needed. Both protocols load independently. Tacit Knowledge governs output quality; First Principles governs reasoning input quality. No conflicts.
+If Tacit Knowledge is already injected into `CLAUDE.md`, no changes needed. Both protocols load independently. Tacit Knowledge governs output quality; First Principles governs reasoning input quality. No conflicts.
 
 ## Uninstall
 
 ```bash
-rm ~/.claude/first-principles.md
+# Remove the First Principles section from ~/.claude/CLAUDE.md (search for "# First Principles — Cognitive Protocol" header)
 rm -rf ~/.claude/skills/first-principles
-# Remove the @~/.claude/first-principles.md line from ~/.claude/CLAUDE.md
 ```
