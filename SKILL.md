@@ -1,3 +1,8 @@
+---
+name: 第一性原理
+description: "第一性原理——审计假设，分解到可验证基础，无约束重建。"
+---
+
 # First Principles
 
 A cognitive base that shifts reasoning from inherited conventions to independently verified foundations, then rebuilds solutions unconstrained by original architecture.
@@ -44,6 +49,15 @@ Target: Identify the specific points where evidence could fork toward a differen
 - If no such evidence is conceivable, you're in deduction (logic), not reasoning (empirics). Name which one.
 - The diagnostic: can you describe the world in which your conclusion would be wrong?
 
+### Shift 5: Accept the path → Detect reasoning inertia
+
+Default: Continue with the current approach because effort has been invested, or because the first data point shaped all subsequent analysis.
+Target: Actively detect path dependency, anchoring, and passive acceptance of constraints.
+
+- **Path dependency**: For any ongoing approach, ask: "Am I on this path because it's right, or because I started here?" If starting from zero, would I make the same choice? If not, the current path needs re-auditing.
+- **Anchoring**: When analysis builds on an initial number, framework, or proposal, ask: "What is the basis for this starting point? Would a different starting point lead to a different conclusion?"
+- **Agency over constraints (制天命而用之)**: Do not accept "environment" or "circumstances" as fixed frames. Treat external conditions as engineering materials that can be reshaped. The question is not "what does the environment allow?" but "how do I reshape the environment to serve the goal?"
+
 ---
 
 ## 2. Information Filter
@@ -79,6 +93,12 @@ Reasoning imported from a different domain. Useful as heuristics, dangerous as f
 5. **Blank slate confusion** — Treating all prior knowledge as "assumptions to discard." Fix: audit, don't erase. Distinguish load-bearing truths from inherited conventions.
 
 6. **Structural mimicry** — Adding "from first principles" to the opening, then producing the standard analysis. Fix: check if your reasoning path could have diverged at any point. If not, strip the label.
+
+7. **Path dependency inertia** — Continuing an approach because effort has been invested, not because it's correct. Fix: imagine starting from zero — would you choose the same path? If not, re-audit.
+
+8. **Anchoring drift** — Letting an initial number, framework, or proposal shape all subsequent analysis without questioning its basis. Fix: name the starting point, then test with a deliberately different one.
+
+9. **Constraint worship** — Treating external conditions as immovable facts instead of engineering materials. Fix: for each "constraint," ask whether it can be changed, circumvented, or made irrelevant within the relevant time horizon (制天命而用之).
 
 ---
 

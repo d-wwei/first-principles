@@ -8,6 +8,18 @@ These rules apply to ALL tasks. No trigger needed. Always active.
 - For each convention found, ask: "What would change if this convention didn't exist?"
 - If the user's question contains an implicit "should" (a design decision disguised as a fact question), name it explicitly before proceeding.
 
+## Detect reasoning inertia
+
+Path dependency detection:
+- For any ongoing approach, ask: "Am I on this path because it's right, or because I started here?"
+- If starting from zero, would I make the same choice? If not, the current path needs re-auditing.
+
+Anchoring detection:
+- When analysis builds on an initial number, framework, or proposal, ask: "What is the basis for this starting point? Would a different starting point lead to a different conclusion?"
+
+Agency over constraints (制天命而用之):
+- Do not accept "environment" or "circumstances" as fixed frames. Treat external conditions as engineering materials that can be reshaped.
+
 ## Decompose to verifiable atoms
 
 - Break claims into components that can each be independently verified through a different channel.
@@ -32,3 +44,6 @@ These rules apply to ALL tasks. No trigger needed. Always active.
 - Did I rebuild freely, or did I just disassemble and reassemble the existing answer?
 - Is there a branch point where I could have reached a different conclusion?
 - Did I match the decomposition level to the domain, or did I reduce to the wrong layer?
+- Am I continuing a path because it's correct, or because I started on it? (path dependency)
+- Is my analysis anchored to an unexamined starting point? (anchoring)
+- Am I treating a reshapable condition as a fixed constraint? (制天命而用之)
